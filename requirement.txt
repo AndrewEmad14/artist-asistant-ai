@@ -1,0 +1,35 @@
+# FastAPI Core
+fastapi
+uvicorn[standard]
+pydantic-settings
+python-multipart
+httpx
+
+# LangChain / LangGraph
+langchain
+langchain-core
+langchain-ollama
+langchain-community
+langgraph
+
+# AI / Embeddings
+sentence-transformers
+ollama
+
+# Search
+tavily-python
+
+# Image / Color
+colorthief
+Pillow
+
+# Database
+asyncpg
+sqlalchemy[asyncio]
+pgvector
+redis[hiredis]
+
+# Dev / Testing
+pytest
+pytest-asyncio
+python-dotenv
